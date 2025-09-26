@@ -1,0 +1,15 @@
+header{
+    text-align: center;
+    font-size:xxx-large;
+}
+img{
+    margin: auto;
+    display: block;
+    width: 50%;
+}
+p{
+    margin: 0;
+}
+h1 h2{
+    text-decoration: dashed;
+}
