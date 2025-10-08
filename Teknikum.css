@@ -1,6 +1,7 @@
 header{
     text-align: center;
     font-size:xxx-large;
+    grid-area: header;
 }
 img{
     margin: auto;
@@ -12,4 +13,25 @@ p{
 }
 h1 h2{
     text-decoration: dashed;
+}
+nav{
+    
+    grid-area: nav;
+}
+body{
+display: grid;
+grid-template-areas: "header"
+"nav"
+"main"
+"footer";
+grid-template-rows: auto auto 1fr auto;
+}
+main{
+    grid-area: main;
+    padding:1em;
+    background:lightgreen;
+}
+footer{
+padding: 1em;
+background:lightgreen;
 }
